@@ -6,7 +6,7 @@
 
 ## Технологии
 
-**Коммерческий опыт:** Linux, KVM / Proxmox, Docker / Harbor, Jenkins / Groovy, Zabbix, Bash, networking, backup & recovery.
+**Коммерческий опыт:** Linux, KVM / Proxmox, Docker / Harbor, SVN / Forgejo, Jenkins / Groovy, Semaphore UI, Bash, Zabbix, AD / LDAP, networking, backup & recovery.
 
 **Учебные проекты и практика:** Kubernetes, Terraform, GitLab CI/CD.
 
